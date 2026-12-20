@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Risco - EncostaSegura Recife</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="header-nav">
+            <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+            <h2>Registrar Risco</h2>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="mensagem" class="mensagem" role="status"></div>
+        <form id="form-risco" class="card form">
+            <label for="endereco">1. Localização</label>
+            <input type="text" id="endereco" placeholder="Endereço completo e bairro" maxlength="200" required>
+            <input type="hidden" id="latitude">
+            <input type="hidden" id="longitude">
+            <button type="button" class="btn btn-secundario" id="btn-localizacao">
+                <i class="fa-solid fa-location-crosshairs"></i> Usar Localização Atual
+            </button>
+
+            <label for="tipo-ocorrencia">2. Problema</label>
+            <select id="tipo-ocorrencia" required>
+                <option value="">Selecione...</option>
+                <option value="barreira">Risco de Barreira</option>
+                <option value="rachadura">Rachadura</option>
+                <option value="deslizamento">Deslizamento de terra</option>
+                <option value="alagamento">Alagamento</option>
+                <option value="arvore">Árvore com risco de queda</option>
+                <option value="outro">Outro</option>
+            </select>
+
+            <label for="descricao">3. Descrição</label>
+            <textarea id="descricao" rows="3" maxlength="1000" placeholder="Descreva o que está acontecendo"></textarea>
+
+            <button type="submit" class="btn btn-sucesso">Enviar Registro</button>
+        </form>
+    </main>
+
+    <script src="js/comum.js"></script>
+    <script src="js/registrar-risco.js"></script>
+</body>
+</html>

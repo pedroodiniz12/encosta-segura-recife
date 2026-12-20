@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentos Perdidos - EncostaSegura Recife</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="header-nav">
+            <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+            <h2>Documentos Perdidos</h2>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h3><i class="fa-solid fa-id-card"></i> Central de Achados e Perdidos</h3>
+            <p>Perdeu ou encontrou documentos durante uma ocorrência? Cadastre aqui ou procure pelo nome.</p>
+        </div>
+
+        <div class="card form">
+            <label for="busca-nome">Procurar documento pelo nome</label>
+            <input type="search" id="busca-nome" placeholder="Digite o nome do proprietário" maxlength="120">
+            <div id="resultado-busca"></div>
+        </div>
+
+        <div id="mensagem" class="mensagem" role="status"></div>
+        <form id="form-documento" class="card form">
+            <label for="situacao-doc">Situação</label>
+            <select id="situacao-doc" required>
+                <option value="encontrado">Encontrei um documento</option>
+                <option value="perdido">Perdi meu documento</option>
+            </select>
+
+            <label for="nome-doc">Nome do Proprietário</label>
+            <input type="text" id="nome-doc" placeholder="Nome completo que consta no documento" maxlength="120" required>
+
+            <label for="tipo-doc">Tipo de Documento</label>
+            <select id="tipo-doc" required>
+                <option value="">Selecione...</option>
+                <option value="rg">RG</option>
+                <option value="cpf">CPF</option>
+                <option value="cnh">CNH</option>
+                <option value="cartao-sus">Cartão SUS</option>
+                <option value="outro">Outro</option>
+            </select>
+
+            <label for="local-doc">Local onde foi perdido/encontrado</label>
+            <input type="text" id="local-doc" placeholder="Ex: Comunidade de Passarinho, Rua Principal" maxlength="200" required>
+
+            <label for="contato-doc">Contato para devolução (opcional, não aparece na busca)</label>
+            <input type="text" id="contato-doc" placeholder="Telefone ou e-mail" maxlength="120">
+
+            <button type="submit" class="btn">Cadastrar Documento</button>
+        </form>
+    </main>
+
+    <script src="js/comum.js"></script>
+    <script src="js/documentos.js"></script>
+</body>
+</html>
